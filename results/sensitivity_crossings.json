@@ -1,0 +1,15 @@
+{
+  "occupancy_5pct": 25.0,
+  "load_scale_5pct": 1.38,
+  "idle_ratio_5pct": 0.291,
+  "deferrable_share_5pct": 39.8,
+  "n_a_5pct": 88,
+  "budget_h_5pct": 50.8,
+  "budget_delay_h_5pct": 23.6,
+  "deferrable_share_values": {
+    "n_a=30": 20.5,
+    "n_a=60": 31.1,
+    "n_a=120": 51.5,
+    "n_a=180": 74.0
+  }
+}

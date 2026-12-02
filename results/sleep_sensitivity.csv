@@ -1,0 +1,11 @@
+dim,value,sleep_pct,shift_under_sleep_pct,combined_pct,sleep_kg,combined_kg
+sleep power (kW),0.05,57.6,12.41,62.9,1682.2,1473.4
+sleep power (kW),0.10,49.4,9.83,54.4,2009.8,1812.3
+sleep power (kW),0.15,41.1,7.97,45.8,2337.4,2151.1
+wait before sleep,0 h,58.5,13.32,64.0,1647.9,1428.4
+wait before sleep,0.5 h,57.6,12.41,62.9,1682.2,1473.4
+wait before sleep,2.5 h,54.7,9.06,58.8,1799.9,1636.9
+wait before sleep,5.5 h,51.4,3.97,53.3,1929.5,1852.9
+wake cost,2 min,57.6,12.41,62.9,1682.2,1473.4
+wake cost,5 min,57.5,12.37,62.8,1687.8,1479.0
+wake cost,10 min,57.3,12.3,62.5,1697.2,1488.4

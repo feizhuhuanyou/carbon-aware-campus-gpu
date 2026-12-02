@@ -1,0 +1,12 @@
+{
+  "month": "2025-11",
+  "n_seeds": 30,
+  "reduction_mean": 3.44,
+  "reduction_min": 2.95,
+  "reduction_max": 3.78,
+  "reduction_sd": 0.21,
+  "seeds_below_5pct": 30,
+  "seed42": 3.27,
+  "delay_mean": 11.63,
+  "delay_max": 13.29
+}

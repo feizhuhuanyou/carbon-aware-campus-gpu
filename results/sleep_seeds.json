@@ -1,0 +1,317 @@
+{
+  "n_seeds": 30,
+  "sleep_only_pct": {
+    "mean": 56.83,
+    "min": 55.68,
+    "max": 57.64,
+    "sd": 0.51,
+    "seed42": 57.64
+  },
+  "sleep_energy_pct": {
+    "mean": 57.88,
+    "min": 57.1,
+    "max": 58.7,
+    "sd": 0.36,
+    "seed42": 58.15
+  },
+  "shift_under_sleep_pct": {
+    "mean": 12.86,
+    "min": 11.0,
+    "max": 14.31,
+    "sd": 0.78,
+    "seed42": 12.41
+  },
+  "combined_pct": {
+    "mean": 62.38,
+    "min": 61.64,
+    "max": 63.31,
+    "sd": 0.43,
+    "seed42": 62.9
+  },
+  "fifo_sleep_kwh": {
+    "mean": 13241.38,
+    "min": 12904.4,
+    "max": 13574.8,
+    "sd": 150.37,
+    "seed42": 13131.8
+  },
+  "ca_sleep_kwh": {
+    "mean": 13328.78,
+    "min": 12987.2,
+    "max": 13669.6,
+    "sd": 151.47,
+    "seed42": 13220.2
+  },
+  "rows": [
+    {
+      "seed": 42,
+      "sleep_only_pct": 57.64,
+      "sleep_energy_pct": 58.15,
+      "shift_under_sleep_pct": 12.41,
+      "combined_pct": 62.9,
+      "fifo_sleep_kwh": 13131.8,
+      "ca_sleep_kwh": 13220.2
+    },
+    {
+      "seed": 43,
+      "sleep_only_pct": 57.37,
+      "sleep_energy_pct": 58.14,
+      "shift_under_sleep_pct": 12.56,
+      "combined_pct": 62.72,
+      "fifo_sleep_kwh": 13125.8,
+      "ca_sleep_kwh": 13208.6
+    },
+    {
+      "seed": 44,
+      "sleep_only_pct": 56.29,
+      "sleep_energy_pct": 57.51,
+      "shift_under_sleep_pct": 13.66,
+      "combined_pct": 62.26,
+      "fifo_sleep_kwh": 13396.8,
+      "ca_sleep_kwh": 13480.4
+    },
+    {
+      "seed": 45,
+      "sleep_only_pct": 56.88,
+      "sleep_energy_pct": 57.97,
+      "shift_under_sleep_pct": 12.98,
+      "combined_pct": 62.47,
+      "fifo_sleep_kwh": 13199.2,
+      "ca_sleep_kwh": 13284.5
+    },
+    {
+      "seed": 46,
+      "sleep_only_pct": 57.16,
+      "sleep_energy_pct": 57.92,
+      "shift_under_sleep_pct": 13.08,
+      "combined_pct": 62.76,
+      "fifo_sleep_kwh": 13226.9,
+      "ca_sleep_kwh": 13315.6
+    },
+    {
+      "seed": 47,
+      "sleep_only_pct": 57.27,
+      "sleep_energy_pct": 58.0,
+      "shift_under_sleep_pct": 12.32,
+      "combined_pct": 62.53,
+      "fifo_sleep_kwh": 13189.7,
+      "ca_sleep_kwh": 13274.2
+    },
+    {
+      "seed": 48,
+      "sleep_only_pct": 56.96,
+      "sleep_energy_pct": 57.78,
+      "shift_under_sleep_pct": 12.06,
+      "combined_pct": 62.15,
+      "fifo_sleep_kwh": 13280.2,
+      "ca_sleep_kwh": 13368.4
+    },
+    {
+      "seed": 49,
+      "sleep_only_pct": 56.28,
+      "sleep_energy_pct": 57.49,
+      "shift_under_sleep_pct": 12.37,
+      "combined_pct": 61.69,
+      "fifo_sleep_kwh": 13407.4,
+      "ca_sleep_kwh": 13497.5
+    },
+    {
+      "seed": 50,
+      "sleep_only_pct": 56.11,
+      "sleep_energy_pct": 57.58,
+      "shift_under_sleep_pct": 13.28,
+      "combined_pct": 61.94,
+      "fifo_sleep_kwh": 13364.1,
+      "ca_sleep_kwh": 13454.2
+    },
+    {
+      "seed": 51,
+      "sleep_only_pct": 56.53,
+      "sleep_energy_pct": 57.1,
+      "shift_under_sleep_pct": 12.1,
+      "combined_pct": 61.79,
+      "fifo_sleep_kwh": 13574.8,
+      "ca_sleep_kwh": 13669.6
+    },
+    {
+      "seed": 52,
+      "sleep_only_pct": 57.27,
+      "sleep_energy_pct": 58.7,
+      "shift_under_sleep_pct": 13.43,
+      "combined_pct": 63.01,
+      "fifo_sleep_kwh": 12904.4,
+      "ca_sleep_kwh": 12987.2
+    },
+    {
+      "seed": 53,
+      "sleep_only_pct": 56.77,
+      "sleep_energy_pct": 57.83,
+      "shift_under_sleep_pct": 12.74,
+      "combined_pct": 62.28,
+      "fifo_sleep_kwh": 13265.8,
+      "ca_sleep_kwh": 13356.9
+    },
+    {
+      "seed": 54,
+      "sleep_only_pct": 56.78,
+      "sleep_energy_pct": 58.33,
+      "shift_under_sleep_pct": 14.16,
+      "combined_pct": 62.9,
+      "fifo_sleep_kwh": 13051.0,
+      "ca_sleep_kwh": 13134.8
+    },
+    {
+      "seed": 55,
+      "sleep_only_pct": 57.05,
+      "sleep_energy_pct": 58.05,
+      "shift_under_sleep_pct": 13.7,
+      "combined_pct": 62.94,
+      "fifo_sleep_kwh": 13172.3,
+      "ca_sleep_kwh": 13263.9
+    },
+    {
+      "seed": 56,
+      "sleep_only_pct": 56.3,
+      "sleep_energy_pct": 57.39,
+      "shift_under_sleep_pct": 13.63,
+      "combined_pct": 62.26,
+      "fifo_sleep_kwh": 13451.7,
+      "ca_sleep_kwh": 13528.8
+    },
+    {
+      "seed": 57,
+      "sleep_only_pct": 57.61,
+      "sleep_energy_pct": 58.01,
+      "shift_under_sleep_pct": 11.37,
+      "combined_pct": 62.43,
+      "fifo_sleep_kwh": 13187.1,
+      "ca_sleep_kwh": 13276.5
+    },
+    {
+      "seed": 58,
+      "sleep_only_pct": 56.68,
+      "sleep_energy_pct": 57.72,
+      "shift_under_sleep_pct": 12.9,
+      "combined_pct": 62.27,
+      "fifo_sleep_kwh": 13313.5,
+      "ca_sleep_kwh": 13416.4
+    },
+    {
+      "seed": 59,
+      "sleep_only_pct": 57.24,
+      "sleep_energy_pct": 57.91,
+      "shift_under_sleep_pct": 11.0,
+      "combined_pct": 61.94,
+      "fifo_sleep_kwh": 13228.4,
+      "ca_sleep_kwh": 13322.0
+    },
+    {
+      "seed": 60,
+      "sleep_only_pct": 56.11,
+      "sleep_energy_pct": 57.71,
+      "shift_under_sleep_pct": 12.97,
+      "combined_pct": 61.81,
+      "fifo_sleep_kwh": 13305.3,
+      "ca_sleep_kwh": 13383.4
+    },
+    {
+      "seed": 61,
+      "sleep_only_pct": 56.29,
+      "sleep_energy_pct": 57.61,
+      "shift_under_sleep_pct": 13.24,
+      "combined_pct": 62.08,
+      "fifo_sleep_kwh": 13356.2,
+      "ca_sleep_kwh": 13432.9
+    },
+    {
+      "seed": 62,
+      "sleep_only_pct": 57.44,
+      "sleep_energy_pct": 58.44,
+      "shift_under_sleep_pct": 12.13,
+      "combined_pct": 62.6,
+      "fifo_sleep_kwh": 13010.2,
+      "ca_sleep_kwh": 13094.2
+    },
+    {
+      "seed": 63,
+      "sleep_only_pct": 56.88,
+      "sleep_energy_pct": 58.1,
+      "shift_under_sleep_pct": 12.6,
+      "combined_pct": 62.31,
+      "fifo_sleep_kwh": 13150.6,
+      "ca_sleep_kwh": 13226.5
+    },
+    {
+      "seed": 64,
+      "sleep_only_pct": 57.19,
+      "sleep_energy_pct": 58.4,
+      "shift_under_sleep_pct": 14.31,
+      "combined_pct": 63.31,
+      "fifo_sleep_kwh": 13031.5,
+      "ca_sleep_kwh": 13122.8
+    },
+    {
+      "seed": 65,
+      "sleep_only_pct": 56.85,
+      "sleep_energy_pct": 57.73,
+      "shift_under_sleep_pct": 12.34,
+      "combined_pct": 62.18,
+      "fifo_sleep_kwh": 13306.1,
+      "ca_sleep_kwh": 13398.9
+    },
+    {
+      "seed": 66,
+      "sleep_only_pct": 56.9,
+      "sleep_energy_pct": 57.98,
+      "shift_under_sleep_pct": 14.18,
+      "combined_pct": 63.01,
+      "fifo_sleep_kwh": 13201.3,
+      "ca_sleep_kwh": 13289.2
+    },
+    {
+      "seed": 67,
+      "sleep_only_pct": 57.41,
+      "sleep_energy_pct": 57.93,
+      "shift_under_sleep_pct": 12.15,
+      "combined_pct": 62.59,
+      "fifo_sleep_kwh": 13213.6,
+      "ca_sleep_kwh": 13302.5
+    },
+    {
+      "seed": 68,
+      "sleep_only_pct": 55.87,
+      "sleep_energy_pct": 57.27,
+      "shift_under_sleep_pct": 13.06,
+      "combined_pct": 61.64,
+      "fifo_sleep_kwh": 13494.4,
+      "ca_sleep_kwh": 13582.6
+    },
+    {
+      "seed": 69,
+      "sleep_only_pct": 56.93,
+      "sleep_energy_pct": 58.12,
+      "shift_under_sleep_pct": 12.89,
+      "combined_pct": 62.48,
+      "fifo_sleep_kwh": 13141.1,
+      "ca_sleep_kwh": 13220.5
+    },
+    {
+      "seed": 70,
+      "sleep_only_pct": 55.68,
+      "sleep_energy_pct": 57.39,
+      "shift_under_sleep_pct": 13.71,
+      "combined_pct": 61.75,
+      "fifo_sleep_kwh": 13445.2,
+      "ca_sleep_kwh": 13537.8
+    },
+    {
+      "seed": 71,
+      "sleep_only_pct": 57.2,
+      "sleep_energy_pct": 58.18,
+      "shift_under_sleep_pct": 12.37,
+      "combined_pct": 62.5,
+      "fifo_sleep_kwh": 13115.0,
+      "ca_sleep_kwh": 13212.5
+    }
+  ]
+}

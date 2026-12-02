@@ -1,0 +1,20 @@
+{
+  "policy": "summary",
+  "energy_kwh": 31377.7,
+  "carbon_fifo_kg": 3971.58,
+  "carbon_time_kg": 3907.16,
+  "carbon_carbon_kg": 3841.71,
+  "reduction_time_aware_pct": 1.62,
+  "reduction_carbon_aware_pct": 3.27,
+  "a_delay_mean_h": 12.47,
+  "a_low_tercile_share_fifo": 0.3081,
+  "a_low_tercile_share_carbon": 0.5454,
+  "makespan_h": 718.0,
+  "ef_min": 33.0,
+  "ef_max": 260.0,
+  "ef_mean": 126.1,
+  "ef_cv": 0.4527,
+  "a_energy_share": 0.2361,
+  "ceiling_pct": 17.85,
+  "adopted": false
+}

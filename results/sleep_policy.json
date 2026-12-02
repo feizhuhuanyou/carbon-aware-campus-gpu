@@ -1,0 +1,15 @@
+{
+  "baseline_kg": 3971.6,
+  "fifo_sleep_kg": 1682.2,
+  "carbon_aware_kg": 3841.7,
+  "carbon_aware_sleep_kg": 1473.4,
+  "sleep_only_pct": 57.6,
+  "shift_only_pct": 3.27,
+  "shift_under_sleep_pct": 12.41,
+  "shift_under_sleep_vs_base_pct": 5.26,
+  "combined_pct": 62.9,
+  "combined_kg_saved": 2498.2,
+  "sleep_energy_pct": 58.1,
+  "sleep_ceiling_energy_pct": 59.1,
+  "idle_node_hours": 37842
+}

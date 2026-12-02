@@ -1,0 +1,43 @@
+{
+  "fifo": {
+    "policy": "fifo",
+    "energy_kwh": 31377.7,
+    "carbon_kg": 3971.58,
+    "makespan_h": 718.0,
+    "a_delay_mean_h": 0.0,
+    "a_delay_max_h": 0.0,
+    "a_low_tercile_share": 0.3081
+  },
+  "time_aware": {
+    "policy": "time_aware",
+    "energy_kwh": 31377.7,
+    "carbon_kg": 3907.16,
+    "makespan_h": 718.0,
+    "a_delay_mean_h": 8.22,
+    "a_delay_max_h": 16.0,
+    "a_low_tercile_share": 0.4381
+  },
+  "carbon_aware": {
+    "policy": "carbon_aware",
+    "energy_kwh": 31377.7,
+    "carbon_kg": 3841.71,
+    "makespan_h": 718.0,
+    "a_delay_mean_h": 12.47,
+    "a_delay_max_h": 24.0,
+    "a_low_tercile_share": 0.5454
+  },
+  "_derived": {
+    "reduction_time_aware_pct": 1.62,
+    "reduction_carbon_aware_pct": 3.27,
+    "tercile_threshold_gco2": 87.0
+  },
+  "_decomposition": {
+    "idle_energy_share": 0.6754,
+    "idle_carbon_kg": 2659.9,
+    "job_energy_share": 0.3246,
+    "A_job_energy_kwh": 7409.6,
+    "A_job_energy_share": 0.2361,
+    "perfect_shift_cap_reduction_pct": 17.8,
+    "min_ef": 33.0
+  }
+}

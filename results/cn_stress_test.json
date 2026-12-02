@@ -1,0 +1,67 @@
+[
+  {
+    "tag": "uk_baseline",
+    "label": "英国 2025-11 原始序列",
+    "k": 1.0,
+    "amp": 0.856,
+    "ef_min": 33.0,
+    "ef_max": 260.0,
+    "ceiling": 17.85,
+    "reduction": 3.27,
+    "time_aware": 1.62,
+    "rho": null,
+    "delay": 12.47
+  },
+  {
+    "tag": "cn_shandong",
+    "label": "山东水平（日内振幅约 61%）",
+    "k": 0.7127,
+    "amp": 0.61,
+    "ef_min": 41.6,
+    "ef_max": 246.1,
+    "ceiling": 16.21,
+    "reduction": 2.44,
+    "time_aware": 1.04,
+    "rho": null,
+    "delay": 12.33
+  },
+  {
+    "tag": "cn_anhui_yangzhou",
+    "label": "江苏扬州水平（约 32%）",
+    "k": 0.3739,
+    "amp": 0.32,
+    "ef_min": 51.7,
+    "ef_max": 229.7,
+    "ceiling": 14.27,
+    "reduction": 1.59,
+    "time_aware": 0.35,
+    "rho": null,
+    "delay": 11.42
+  },
+  {
+    "tag": "cn_shanxi",
+    "label": "山西冬季水平（约 31%）",
+    "k": 0.3622,
+    "amp": 0.31,
+    "ef_min": 52.0,
+    "ef_max": 229.1,
+    "ceiling": 14.2,
+    "reduction": 1.57,
+    "time_aware": 0.32,
+    "rho": null,
+    "delay": 11.42
+  },
+  {
+    "tag": "cn_hebei",
+    "label": "河北北部水平（约 18%）",
+    "k": 0.2103,
+    "amp": 0.18,
+    "ef_min": 56.5,
+    "ef_max": 221.7,
+    "ceiling": 13.33,
+    "reduction": 1.29,
+    "time_aware": 0.01,
+    "rho": null,
+    "delay": 10.43
+  }
+]

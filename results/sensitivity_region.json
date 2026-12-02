@@ -1,0 +1,18 @@
+[
+  {
+    "idle_ratio": 0.2,
+    "occupancy_5pct": 11.9
+  },
+  {
+    "idle_ratio": 0.3,
+    "occupancy_5pct": 18.3
+  },
+  {
+    "idle_ratio": 0.4,
+    "occupancy_5pct": 25.0
+  },
+  {
+    "idle_ratio": 0.5,
+    "occupancy_5pct": 43.7
+  }
+]

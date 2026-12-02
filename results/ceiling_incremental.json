@@ -1,0 +1,122 @@
+{
+  "months": [
+    {
+      "month": "2025-01",
+      "achieved_pct": 2.14,
+      "perfect_pct": 14.87,
+      "budget_pct": 2.14,
+      "attainment_pct": 100.2,
+      "identity_kg": 34.28
+    },
+    {
+      "month": "2025-03",
+      "achieved_pct": 3.02,
+      "perfect_pct": 13.13,
+      "budget_pct": 3.05,
+      "attainment_pct": 99.0,
+      "identity_kg": -12.29
+    },
+    {
+      "month": "2025-04",
+      "achieved_pct": 2.89,
+      "perfect_pct": 10.85,
+      "budget_pct": 2.89,
+      "attainment_pct": 100.0,
+      "identity_kg": -22.53
+    },
+    {
+      "month": "2025-05",
+      "achieved_pct": 3.72,
+      "perfect_pct": 14.18,
+      "budget_pct": 3.73,
+      "attainment_pct": 99.8,
+      "identity_kg": 15.64
+    },
+    {
+      "month": "2025-06",
+      "achieved_pct": 4.15,
+      "perfect_pct": 11.93,
+      "budget_pct": 4.15,
+      "attainment_pct": 99.9,
+      "identity_kg": 41.76
+    },
+    {
+      "month": "2025-07",
+      "achieved_pct": 3.48,
+      "perfect_pct": 11.86,
+      "budget_pct": 3.49,
+      "attainment_pct": 99.8,
+      "identity_kg": -0.4
+    },
+    {
+      "month": "2025-08",
+      "achieved_pct": 2.51,
+      "perfect_pct": 11.23,
+      "budget_pct": 2.53,
+      "attainment_pct": 99.2,
+      "identity_kg": -20.36
+    },
+    {
+      "month": "2025-09",
+      "achieved_pct": 2.97,
+      "perfect_pct": 9.27,
+      "budget_pct": 2.98,
+      "attainment_pct": 99.7,
+      "identity_kg": 1.01
+    },
+    {
+      "month": "2025-10",
+      "achieved_pct": 2.17,
+      "perfect_pct": 15.09,
+      "budget_pct": 2.17,
+      "attainment_pct": 99.8,
+      "identity_kg": 27.61
+    },
+    {
+      "month": "2025-11",
+      "achieved_pct": 3.27,
+      "perfect_pct": 12.95,
+      "budget_pct": 3.27,
+      "attainment_pct": 100.0,
+      "identity_kg": 129.87
+    },
+    {
+      "month": "2025-12",
+      "achieved_pct": 3.25,
+      "perfect_pct": 11.59,
+      "budget_pct": 3.25,
+      "attainment_pct": 100.0,
+      "identity_kg": 16.7
+    }
+  ],
+  "nov": {
+    "perfect_A_pct": 10.0,
+    "perfect_AB_pct": 12.95,
+    "budget_AB_pct": 3.27,
+    "achieved_pct": 3.27,
+    "idle_backfill_ratio": 0.56,
+    "peak_nodes_fifo": 45,
+    "peak_nodes_carbon_aware": 56,
+    "capacity_binding": false
+  },
+  "ledger": {
+    "total_job_kg": 1311.7,
+    "idle_kg": 2659.9,
+    "A_kg": 953.3,
+    "A_share_of_ledger_pct": 72.7,
+    "B_kg": 296.4,
+    "C_kg": 62.0,
+    "C_share_of_ledger_pct": 4.7,
+    "A_min_kg": 6.2,
+    "A_median_kg": 13.6,
+    "A_max_kg": 35.4,
+    "C_median_kg": 0.16,
+    "top10_share_pct": 20.8,
+    "largest": {
+      "id": "A17",
+      "kwh": 152.9,
+      "kg_fifo": 35.4,
+      "kg_carbon_aware": 30.8
+    }
+  }
+}
